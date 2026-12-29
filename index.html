@@ -1,21 +1,342 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Personal Website</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing.com - Learn Typing</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7ed;
+}
+
+/* Main Background */
+.background {
+    background: #3187cf;
+    min-height: 800px;
+    padding: 70px 5%;
+}
+
+/* Browser Window */
+.browser {
+    max-width: 1250px;
+    margin: auto;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px #5555;
+}
+
+/* Browser Header */
+.browser-header {
+    height: 55px;
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    gap: 10px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ef6464;
+}
+
+.dot:nth-child(2) {
+    background: #f2c34e;
+}
+
+.dot:nth-child(3) {
+    background: #62bd75;
+}
+
+.address {
+    background: #f1f1f1;
+    height: 28px;
+    flex: 1;
+    margin: 0 25px;
+    border-radius: 8px;
+}
+
+/* Hero Section */
+.hero {
+    background: #65b4e5;
+    color: white;
+    padding: 30px 7% 100px;
+    clip-path: polygon(0 0, 100% 0, 100% 75%, 0 100%);
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 120px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Content */
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex: 1.2;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    color: #333;
+    padding: 25px 20px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 210px;
+    box-shadow: 0 5px 10px #0002;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+}
+
+button {
+    background: #f4cf60;
+    border: none;
+    padding: 12px 18px;
+    margin-top: 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Features Section */
+.features {
+    padding: 10px 6% 45px;
+    text-align: center;
+}
+
+.features h2 {
+    color: #367da7;
+    margin-bottom: 35px;
+    line-height: 1.5;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+}
+
+.feature {
+    color: #518cae;
+    font-size: 13px;
+}
+
+.feature span {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .background {
+        padding: 20px 3%;
+    }
+
+    nav {
+        margin-bottom: 60px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .feature-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+<div class="background">
 
-    <h2>About Me</h2>
+<div class="browser">
 
-    <p>Hello! I am a BCA student.</p>
+<div class="browser-header">
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="dot"></div>
+    <div class="address"></div>
+</div>
 
-    <p>I am learning C programming,
-       HTML, CSS and JavaScript.</p>
-    <p>Make a first website</p>
+<section class="hero">
+
+<nav>
+    <div class="logo">typing.com</div>
+
+    <ul>
+        <li><a href="#">Instructors</a></li>
+        <li><a href="#">Students</a></li>
+    </ul>
+
+    <div>
+        🇺🇸 US English &nbsp;
+        <a href="#">Log In</a> &nbsp;
+        <a href="#">Sign Up</a>
+    </div>
+</nav>
+
+<div class="hero-content">
+
+<div class="hero-text">
+    <h1>Learn to Type Faster<br>
+    and Easier for Free!</h1>
+
+    <p>✔ Aligned to Federal and State Standards</p>
+    <p>✔ Prepares Students for Standardized Testing</p>
+    <p>✔ Powerful District and Classroom Management</p>
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Learn to Type for Free</h3>
+        <p>
+        Join millions of Typing.com users and learn
+        to type at your own pace with gamified
+        lessons and student-led progression.
+        </p>
+        <button onclick="alert('Welcome to Typing Lessons!')">
+            Start Typing Today »
+        </button>
+    </div>
+
+    <div class="card">
+        <h3>For Instructors and Admins</h3>
+        <p>
+        Manage class and student-level settings
+        and meet student needs with timed tests,
+        custom lessons, auto reporting and more.
+        </p>
+        <button onclick="alert('Welcome!')">
+            Sign Up Now »
+        </button>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- Features -->
+<section class="features">
+
+<h2>
+Go Beyond Typing with<br>
+Digital Citizenship, Coding, and Career Prep
+</h2>
+
+<div class="feature-list">
+
+    <div class="feature">
+        <span>⌨️</span>
+        Comprehensive<br>Keyboarding
+    </div>
+
+    <div class="feature">
+        <span>💻</span>
+        Computer Basics<br>& Tech Literacy
+    </div>
+
+    <div class="feature">
+        <span>🛡️</span>
+        Online Behavior<br>& Safety
+    </div>
+
+    <div class="feature">
+        <span>👨‍💻</span>
+        Coding<br>Fundamentals
+    </div>
+
+    <div class="feature">
+        <span>💼</span>
+        Career Prep &<br>Professionalism
+    </div>
+
+    <div class="feature">
+        <span>🌐</span>
+        English, Spanish<br>& Portuguese
+    </div>
+
+</div>
+</section>
+
+</div>
+</div>
 
 </body>
 </html>
+
