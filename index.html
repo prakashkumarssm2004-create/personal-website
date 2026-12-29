@@ -446,14 +446,52 @@ function resetTest() {
     document.getElementById("accuracy").innerText = "Accuracy: 100%";
     document.getElementById("result").innerText = "";
 }
-document.getElementById("loginSection").style.display = "none";
 
-document.getElementById("dashboard").style.display = "block";
+const loginForm = document.getElementById("loginForm");
 
-document.getElementById("studentName").innerText =
-    "Welcome " + username + "!";
+loginForm.addEventListener("submit", function(event) {
+    event.preventDefault();
 
-document.getElementById("logoutButton").style.display = "inline-block";
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
+
+    if (username === "student123" && password === "12345") {
+
+        document.getElementById("loginMessage").innerText =
+            "Welcome " + username + "! Login Successful.";
+
+        document.getElementById("logoutButton").style.display =
+            "inline-block";
+
+        loginForm.style.display = "none";
+
+    } else {
+
+        document.getElementById("loginMessage").innerText =
+            "Invalid Login ID or Password!";
+    }
+});
+
+document.getElementById("showPassword").addEventListener(
+    "change", function() {
+
+        document.getElementById("password").type =
+            this.checked ? "text" : "password";
+    }
+);
+
+function logout() {
+
+    document.getElementById("loginMessage").innerText =
+        "You have logged out.";
+
+    document.getElementById("logoutButton").style.display =
+        "none";
+
+    loginForm.style.display = "block";
+    loginForm.reset();
+}
+
 
 </script>
 
