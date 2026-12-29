@@ -337,6 +337,33 @@ Digital Citizenship, Coding, and Career Prep
 </div>
 </div>
 
+
+<section id="typing-test" style="padding:40px; text-align:center;">
+    <h2>Typing Speed Test</h2>
+
+    <p id="sample">
+        Practice typing every day to improve your
+        typing speed and accuracy.
+    </p>
+
+    <textarea
+        id="typingInput"
+        placeholder="Start typing here..."
+        rows="5"
+        style="width:90%; max-width:600px; padding:15px;"
+        disabled>
+    </textarea>
+
+    <br><br>
+
+    <button onclick="startTest()">Start Test</button>
+    <button onclick="resetTest()">Reset</button>
+
+    <h3 id="timer">Time: 0 seconds</h3>
+    <h3 id="speed">Speed: 0 WPM</h3>
+    <h3 id="accuracy">Accuracy: 100%</h3>
+    <h3 id="result"></h3>
+</section>
 </body>
 </html>
 
