@@ -18,3 +18,42 @@ p {
     color: black;
     font-size: 20px;
 }
+.login-section {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f0f8ff;
+}
+
+.login-section h2 {
+    color: #287db7;
+    margin-bottom: 20px;
+}
+
+.login-section input[type="text"],
+.login-section input[type="password"] {
+    display: block;
+    width: 90%;
+    max-width: 350px;
+    padding: 13px;
+    margin: 12px auto;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+.login-section input[type="checkbox"] {
+    width: auto;
+}
+
+.login-section button {
+    background: #f4cf60;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#loginMessage {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
