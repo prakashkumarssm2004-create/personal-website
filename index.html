@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Typing.com - Learn Typing</title>
+<title>TypeMaster - Typing Practice</title>
 
 <style>
 * {
@@ -15,74 +15,19 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f8f7ed;
+    background: #f4f7fb;
+    color: #25364a;
 }
 
-/* Main Background */
-.background {
-    background: #3187cf;
-    min-height: 800px;
-    padding: 70px 5%;
-}
-
-/* Browser Window */
-.browser {
-    max-width: 1250px;
-    margin: auto;
-    background: white;
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 10px 30px #5555;
-}
-
-/* Browser Header */
-.browser-header {
-    height: 55px;
-    display: flex;
-    align-items: center;
-    padding: 0 25px;
-    gap: 10px;
-}
-
-.dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: #ef6464;
-}
-
-.dot:nth-child(2) {
-    background: #f2c34e;
-}
-
-.dot:nth-child(3) {
-    background: #62bd75;
-}
-
-.address {
-    background: #f1f1f1;
-    height: 28px;
-    flex: 1;
-    margin: 0 25px;
-    border-radius: 8px;
-}
-
-/* Hero Section */
-.hero {
-    background: #65b4e5;
+header {
+    background: #176fc1;
     color: white;
-    padding: 30px 7% 100px;
-    clip-path: polygon(0 0, 100% 0, 100% 75%, 0 100%);
-}
-
-/* Navbar */
-nav {
+    padding: 18px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
-    margin-bottom: 120px;
 }
 
 .logo {
@@ -90,10 +35,10 @@ nav {
     font-weight: bold;
 }
 
-nav ul {
+nav {
     display: flex;
-    gap: 25px;
-    list-style: none;
+    gap: 20px;
+    align-items: center;
 }
 
 nav a {
@@ -101,120 +46,153 @@ nav a {
     text-decoration: none;
 }
 
-/* Hero Content */
-.hero-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-    flex-wrap: wrap;
+button {
+    background: #f5ca55;
+    color: #25364a;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
 }
 
-.hero-text {
-    flex: 1;
-    min-width: 250px;
+button:hover {
+    background: #e9b934;
 }
 
-.hero-text h1 {
-    font-size: 36px;
+.hero {
+    background: linear-gradient(120deg, #176fc1, #65b9e9);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
     margin-bottom: 20px;
 }
 
-.hero-text p {
-    margin: 12px 0;
-    font-size: 14px;
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 25px;
 }
 
 .cards {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
-    flex: 1.2;
-    flex-wrap: wrap;
 }
 
 .card {
     background: white;
-    color: #333;
-    padding: 25px 20px;
+    padding: 25px;
+    text-align: center;
     border-radius: 12px;
-    flex: 1;
-    min-width: 210px;
-    box-shadow: 0 5px 10px #0002;
+    box-shadow: 0 3px 12px #0001;
 }
 
-.card h3 {
+.card h2 {
     margin-bottom: 12px;
 }
 
 .card p {
-    font-size: 13px;
-    color: #777;
+    color: #64748b;
     line-height: 1.6;
 }
 
-button {
-    background: #f4cf60;
-    border: none;
-    padding: 12px 18px;
-    margin-top: 18px;
-    border-radius: 7px;
-    cursor: pointer;
-}
-
-/* Features Section */
-.features {
-    padding: 10px 6% 45px;
+.login-box, .typing-box {
+    background: white;
+    padding: 30px;
+    max-width: 550px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #0001;
     text-align: center;
 }
 
-.features h2 {
-    color: #367da7;
-    margin-bottom: 35px;
-    line-height: 1.5;
+input, textarea, select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccd5df;
+    border-radius: 7px;
+    font-size: 15px;
 }
 
-.feature-list {
+textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+#sample {
+    background: #eef6ff;
+    padding: 18px;
+    line-height: 1.8;
+    border-radius: 8px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.stats {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px 0;
 }
 
-.feature {
-    color: #518cae;
+.stat {
+    background: #eef6ff;
+    padding: 15px 5px;
+    border-radius: 8px;
+}
+
+.stat h2 {
+    color: #176fc1;
+}
+
+.stat p {
     font-size: 13px;
 }
 
-.feature span {
-    display: block;
-    font-size: 32px;
-    margin-bottom: 15px;
+.hidden {
+    display: none !important;
 }
 
-/* Mobile Responsive */
-@media (max-width: 768px) {
-    .background {
-        padding: 20px 3%;
+.message {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+footer {
+    background: #17334e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 30px;
     }
 
-    nav {
-        margin-bottom: 60px;
+    header {
+        justify-content: center;
     }
 
-    .hero-content {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .cards {
-        flex-direction: column;
-    }
-
-    .feature-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero-text h1 {
-        font-size: 28px;
+    .stats {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 </style>
@@ -222,314 +200,459 @@ button {
 
 <body>
 
-<div class="background">
+<header>
+    <div class="logo">⌨ TypeMaster</div>
 
-<div class="browser">
+    <nav>
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('practice')">Practice</a>
+        <a href="#" onclick="showPage('login')">Login</a>
+    </nav>
 
-<div class="browser-header">
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="dot"></div>
-    <div class="address"></div>
-</div>
+    <button id="logoutBtn" class="hidden" onclick="logout()">
+        Logout
+    </button>
+</header>
 
-<section class="hero">
+<!-- HOME PAGE -->
 
-<nav>
-    <div class="logo">typing.com</div>
+<section id="home">
 
-    <ul>
-        <li><a href="#">Instructors</a></li>
-        <li><a href="#">Students</a></li>
-    </ul>
-
-    <div>
-        🇮🇳 India &nbsp;
-        <a href="#">Log In</a> &nbsp;
-        <a href="#">Sign Up</a>
-    </div>
-</nav>
-
-<div class="hero-content">
-
-<div class="hero-text">
-    <h1>Learn to Type Faster<br>
-    and Easier for Free!</h1>
-
-    <p>✔ Aligned to Federal and State Standards</p>
-    <p>✔ Prepares Students for Standardized Testing</p>
-    <p>✔ Powerful District and Classroom Management</p>
-</div>
-
-<div class="cards">
-
-    <div class="card">
-        <h3>Learn to Type for Free</h3>
-        <p>
-        Join millions of Typing.com users and learn
-        to type at your own pace with gamified
-        lessons and student-led progression.
-        </p>
-        <button onclick="alert('Welcome to Typing Lessons!')">
-            Start Typing Today »
+    <div class="hero">
+        <h1>Learn Typing Faster!</h1>
+        <p>Improve your typing speed and accuracy with TypeMaster.</p>
+        <button onclick="showPage('practice')">
+            Start Typing Practice
         </button>
     </div>
 
-    <div class="card">
-        <h3>For Instructors and Admins</h3>
-        <p>
-        Manage class and student-level settings
-        and meet student needs with timed tests,
-        custom lessons, auto reporting and more.
-        </p>
-        <button onclick="alert('Welcome!')">
-            Sign Up Now »
-        </button>
-    </div>
+    <div class="container">
+        <h2 class="section-title">Our Features</h2>
 
-</div>
-</div>
+        <div class="cards">
+
+            <div class="card">
+                <h2>⌨️</h2>
+                <h3>Typing Practice</h3>
+                <p>Practice typing every day.</p>
+            </div>
+
+            <div class="card">
+                <h2>⚡</h2>
+                <h3>Speed Test</h3>
+                <p>Calculate your words per minute.</p>
+            </div>
+
+            <div class="card">
+                <h2>🎯</h2>
+                <h3>Accuracy</h3>
+                <p>Check your typing accuracy.</p>
+            </div>
+
+            <div class="card">
+                <h2>🏆</h2>
+                <h3>Progress</h3>
+                <p>Track your best typing score.</p>
+            </div>
+
+        </div>
+    </div>
 </section>
 
-<!-- Features -->
-<section class="features">
+<!-- LOGIN PAGE -->
 
-<h2>
-Go Beyond Typing with<br>
-Digital Citizenship, Coding, and Career Prep
-</h2>
+<section id="login" class="hidden">
 
-<div class="feature-list">
+    <div class="login-box">
+        <h2>Student Login</h2>
 
-    <div class="feature">
-        <span>⌨️</span>
-        Comprehensive<br>Keyboarding
+        <form id="loginForm">
+            <input id="username" placeholder="Enter Username" required>
+
+            <input id="password" type="password"
+                   placeholder="Enter Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="loginMessage" class="message"></p>
+
+        <p>New student? <a href="#" onclick="showPage('signup')">Sign Up</a></p>
     </div>
 
-    <div class="feature">
-        <span>💻</span>
-        Computer Basics<br>& Tech Literacy
-    </div>
-
-    <div class="feature">
-        <span>🛡️</span>
-        Online Behavior<br>& Safety
-    </div>
-
-    <div class="feature">
-        <span>👨‍💻</span>
-        Coding<br>Fundamentals
-    </div>
-
-    <div class="feature">
-        <span>💼</span>
-        Career Prep &<br>Professionalism
-    </div>
-
-    <div class="feature">
-        <span>🌐</span>
-        English, Spanish<br>& Portuguese
-    </div>
-
-</div>
 </section>
 
-</div>
-</div>
+<!-- SIGNUP PAGE -->
 
+<section id="signup" class="hidden">
 
-<section id="typing-test" style="padding:40px; text-align:center;">
-    <h2>Typing Speed Test</h2>
+    <div class="login-box">
+        <h2>Create Account</h2>
 
-    <p id="sample">
-        Practice typing every day to improve your
-        typing speed and accuracy.
-    </p>
+        <form id="signupForm">
+            <input id="newUsername" placeholder="Create Username" required>
 
-    <textarea
-        id="typingInput"
-        placeholder="Start typing here..."
-        rows="5"
-        style="width:90%; max-width:600px; padding:15px;"
-        disabled>
-    </textarea>
+            <input id="newPassword" type="password"
+                   placeholder="Create Password" required>
 
-    <br><br>
+            <button type="submit">Create Account</button>
+        </form>
 
-    <button onclick="startTest()">Start Test</button>
-    <button onclick="resetTest()">Reset</button>
+        <p id="signupMessage" class="message"></p>
+    </div>
 
-    <h3 id="timer">Time: 0 seconds</h3>
-    <h3 id="speed">Speed: 0 WPM</h3>
-    <h3 id="accuracy">Accuracy: 100%</h3>
-    <h3 id="result"></h3>
 </section>
+
+<!-- DASHBOARD -->
+
+<section id="dashboard" class="hidden">
+
+    <div class="container">
+        <h2 class="section-title" id="welcome"></h2>
+
+        <div class="cards">
+            <div class="card">
+                <h2>⚡</h2>
+                <h3>Best Speed</h3>
+                <p id="bestSpeed">0 WPM</p>
+            </div>
+
+            <div class="card">
+                <h2>🎯</h2>
+                <h3>Best Accuracy</h3>
+                <p id="bestAccuracy">0%</p>
+            </div>
+
+            <div class="card">
+                <h2>📝</h2>
+                <h3>Tests Completed</h3>
+                <p id="totalTests">0</p>
+            </div>
+        </div>
+
+        <div style="text-align:center;margin-top:30px;">
+            <button onclick="showPage('practice')">
+                Start Practice
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- TYPING PRACTICE -->
+
+<section id="practice" class="hidden">
+
+    <div class="typing-box">
+
+        <h2>Typing Speed Test</h2>
+        <p>Type the paragraph shown below.</p>
+
+        <div id="sample"></div>
+
+        <select id="duration">
+            <option value="60">60 Seconds</option>
+            <option value="30">30 Seconds</option>
+            <option value="120">120 Seconds</option>
+        </select>
+
+        <textarea id="typingInput"
+            placeholder="Click Start Test and type here..."
+            disabled></textarea>
+
+        <div class="stats">
+
+            <div class="stat">
+                <h2 id="time">60</h2>
+                <p>Seconds</p>
+            </div>
+
+            <div class="stat">
+                <h2 id="speed">0</h2>
+                <p>WPM</p>
+            </div>
+
+            <div class="stat">
+                <h2 id="accuracy">100%</h2>
+                <p>Accuracy</p>
+            </div>
+
+        </div>
+
+        <button onclick="startTest()">Start Test</button>
+        <button onclick="resetTest()">Reset</button>
+
+        <p id="testMessage" class="message"></p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 TypeMaster | Typing Practice Website</p>
+</footer>
 
 <script>
-let startTime;
-let timerInterval;
-let started = false;
+
+// WEBSITE NAVIGATION
+
+function showPage(page) {
+    document.querySelectorAll("body > section").forEach(section => {
+        section.classList.add("hidden");
+    });
+
+    document.getElementById(page).classList.remove("hidden");
+    window.scrollTo(0, 0);
+}
+
+// ACCOUNT SYSTEM - FRONTEND DEMO
+
+let currentUser = localStorage.getItem("currentUser");
+
+function updateHeader() {
+    document.getElementById("logoutBtn").classList.toggle(
+        "hidden", !currentUser
+    );
+}
+
+function showDashboard() {
+    document.getElementById("welcome").innerText =
+        "Welcome, " + currentUser + "!";
+
+    let data = JSON.parse(
+        localStorage.getItem("stats_" + currentUser) ||
+        '{"bestSpeed":0,"bestAccuracy":0,"tests":0}'
+    );
+
+    document.getElementById("bestSpeed").innerText =
+        data.bestSpeed + " WPM";
+
+    document.getElementById("bestAccuracy").innerText =
+        data.bestAccuracy + "%";
+
+    document.getElementById("totalTests").innerText =
+        data.tests;
+
+    showPage("dashboard");
+}
+
+document.getElementById("signupForm").addEventListener(
+"submit", function(e) {
+    e.preventDefault();
+
+    let username = document.getElementById("newUsername").value.trim();
+    let password = document.getElementById("newPassword").value;
+
+    let users = JSON.parse(localStorage.getItem("users") || "{}");
+
+    if (users[username]) {
+        document.getElementById("signupMessage").innerText =
+            "Username already exists!";
+        return;
+    }
+
+    users[username] = password;
+    localStorage.setItem("users", JSON.stringify(users));
+
+    document.getElementById("signupMessage").innerText =
+        "Account created! Please login.";
+
+    this.reset();
+});
+
+document.getElementById("loginForm").addEventListener(
+"submit", function(e) {
+    e.preventDefault();
+
+    let username = document.getElementById("username").value.trim();
+    let password = document.getElementById("password").value;
+
+    let users = JSON.parse(localStorage.getItem("users") || "{}");
+
+    if (users[username] === password) {
+        currentUser = username;
+        localStorage.setItem("currentUser", username);
+
+        updateHeader();
+        showDashboard();
+    } else {
+        document.getElementById("loginMessage").innerText =
+            "Invalid Username or Password!";
+    }
+});
+
+function logout() {
+    localStorage.removeItem("currentUser");
+    currentUser = null;
+    updateHeader();
+    showPage("home");
+}
+
+// TYPING TEST
+
+const paragraphs = [
+    "Practice typing every day to improve your speed and accuracy.",
+    "Learning programming helps us solve problems and create useful applications.",
+    "Computer technology makes communication and learning easier for everyone."
+];
+
+let sample = "";
+let timer = null;
+let remaining = 60;
+let running = false;
+let startedAt = 0;
+let correctCharacters = 0;
+let finished = false;
 
 const input = document.getElementById("typingInput");
-const sample = document.getElementById("sample").innerText.trim();
+
+function chooseParagraph() {
+    sample = paragraphs[Math.floor(Math.random() * paragraphs.length)];
+    document.getElementById("sample").innerText = sample;
+}
+
+chooseParagraph();
 
 function startTest() {
-    clearInterval(timerInterval);
+    clearInterval(timer);
+
+    remaining = Number(document.getElementById("duration").value);
+    running = false;
+    finished = false;
 
     input.value = "";
     input.disabled = false;
     input.focus();
 
-    started = false;
-    startTime = null;
+    document.getElementById("time").innerText = remaining;
+    document.getElementById("speed").innerText = 0;
+    document.getElementById("accuracy").innerText = "100%";
+    document.getElementById("testMessage").innerText = "";
 
-    document.getElementById("timer").innerText = "Time: 0 seconds";
-    document.getElementById("speed").innerText = "Speed: 0 WPM";
-    document.getElementById("accuracy").innerText = "Accuracy: 100%";
-    document.getElementById("result").innerText = "";
+    startedAt = Date.now();
 }
 
-input.addEventListener("input", function () {
-    if (!started) {
-        started = true;
-        startTime = Date.now();
-        timerInterval = setInterval(updateResult, 1000);
+input.addEventListener("input", function() {
+    if (finished) return;
+
+    if (!running && input.value.length > 0) {
+        running = true;
+
+        timer = setInterval(() => {
+            remaining--;
+            document.getElementById("time").innerText = remaining;
+
+            calculate();
+
+            if (remaining <= 0) {
+                finishTest();
+            }
+        }, 1000);
     }
 
-    updateResult();
+    calculate();
+
+    if (input.value === sample) {
+        finishTest();
+    }
 });
 
-function updateResult() {
+function calculate() {
     let typed = input.value;
-    let elapsed = (Date.now() - startTime) / 1000;
-    let minutes = elapsed / 60;
-
-    let words = typed.trim() ? typed.trim().split(/\s+/).length : 0;
-    let wpm = minutes > 0 ? Math.round(words / minutes) : 0;
-
     let correct = 0;
 
     for (let i = 0; i < typed.length; i++) {
-        if (typed[i] === sample[i]) correct++;
+        if (typed[i] === sample[i]) {
+            correct++;
+        }
     }
+
+    correctCharacters = correct;
+
+    let elapsed = (Date.now() - startedAt) / 60000;
+    let wpm = elapsed > 0
+        ? Math.round((typed.length / 5) / elapsed)
+        : 0;
 
     let accuracy = typed.length > 0
         ? Math.round(correct / typed.length * 100)
         : 100;
 
-    document.getElementById("timer").innerText =
-        "Time: " + Math.floor(elapsed) + " seconds";
-
-    document.getElementById("speed").innerText =
-        "Speed: " + wpm + " WPM";
-
+    document.getElementById("speed").innerText = wpm;
     document.getElementById("accuracy").innerText =
-        "Accuracy: " + accuracy + "%";
+        accuracy + "%";
+}
 
-    if (typed === sample) {
-        clearInterval(timerInterval);
-        input.disabled = true;
-        document.getElementById("result").innerText =
-            "Congratulations! Test Completed!";
-    }
+function finishTest() {
+    if (finished) return;
+
+    finished = true;
+    clearInterval(timer);
+    input.disabled = true;
+
+    let typed = input.value;
+    let elapsed = Math.max(
+        (Date.now() - startedAt) / 60000,
+        1 / 60
+    );
+
+    let wpm = Math.round((typed.length / 5) / elapsed);
+    let accuracy = typed.length > 0
+        ? Math.round(correctCharacters / typed.length * 100)
+        : 100;
+
+    document.getElementById("speed").innerText = wpm;
+    document.getElementById("accuracy").innerText =
+        accuracy + "%";
+
+    document.getElementById("testMessage").innerText =
+        "Test completed! Your speed: " + wpm + " WPM";
+
+    saveResult(wpm, accuracy);
+}
+
+function saveResult(wpm, accuracy) {
+    if (!currentUser) return;
+
+    let key = "stats_" + currentUser;
+
+    let data = JSON.parse(localStorage.getItem(key) ||
+        '{"bestSpeed":0,"bestAccuracy":0,"tests":0}');
+
+    data.bestSpeed = Math.max(data.bestSpeed, wpm);
+    data.bestAccuracy = Math.max(data.bestAccuracy, accuracy);
+    data.tests++;
+
+    localStorage.setItem(key, JSON.stringify(data));
 }
 
 function resetTest() {
-    clearInterval(timerInterval);
-    started = false;
-    startTime = null;
+    clearInterval(timer);
+    running = false;
+    finished = false;
+
     input.value = "";
     input.disabled = true;
 
-    document.getElementById("timer").innerText = "Time: 0 seconds";
-    document.getElementById("speed").innerText = "Speed: 0 WPM";
-    document.getElementById("accuracy").innerText = "Accuracy: 100%";
-    document.getElementById("result").innerText = "";
+    remaining = Number(document.getElementById("duration").value);
+
+    document.getElementById("time").innerText = remaining;
+    document.getElementById("speed").innerText = 0;
+    document.getElementById("accuracy").innerText = "100%";
+    document.getElementById("testMessage").innerText = "";
+
+    chooseParagraph();
 }
 
-const loginForm = document.getElementById("loginForm");
+// INITIAL PAGE
 
-loginForm.addEventListener("submit", function(event) {
-    event.preventDefault();
+updateHeader();
 
-    let username = document.getElementById("username").value;
-    let password = document.getElementById("password").value;
-
-    if (username === "student123" && password === "12345") {
-
-        document.getElementById("loginMessage").innerText =
-            "Welcome " + username + "! Login Successful.";
-
-        document.getElementById("logoutButton").style.display =
-            "inline-block";
-
-        loginForm.style.display = "none";
-
-    } else {
-
-        document.getElementById("loginMessage").innerText =
-            "Invalid Login ID or Password!";
-    }
-});
-
-document.getElementById("showPassword").addEventListener(
-    "change", function() {
-
-        document.getElementById("password").type =
-            this.checked ? "text" : "password";
-    }
-);
-
-function logout() {
-
-    document.getElementById("loginMessage").innerText =
-        "You have logged out.";
-
-    document.getElementById("logoutButton").style.display =
-        "none";
-
-    loginForm.style.display = "block";
-    loginForm.reset();
+if (currentUser) {
+    showDashboard();
+} else {
+    showPage("home");
 }
-
 
 </script>
 
-<section class="login-section" id="loginSection">
-
-    <h2>Student Login</h2>
-
-    <form id="loginForm">
-        <input
-            type="text"
-            id="username"
-            placeholder="Enter Login ID"
-            required
-        >
-
-        <input
-            type="password"
-            id="password"
-            placeholder="Enter Password"
-            required
-        >
-
-        <label>
-            <input type="checkbox" id="showPassword">
-            Show Password
-        </label>
-
-        <button type="submit">Login</button>
-    </form>
-
-    <p id="loginMessage"></p>
-
-    <button onclick="logout()" id="logoutButton"
-        style="display:none;">
-        Logout
-    </button>
-
-</section>
 </body>
 </html>
-
