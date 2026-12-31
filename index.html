@@ -652,7 +652,46 @@ if (currentUser) {
     showPage("home");
 }
 
-</script>
+<body>
+
+    <h1>My Typing Website</h1>
+
+    <!-- Existing website code -->
+
+    <!-- Typing Practice Section START -->
+    <h2>Typing Practice</h2>
+
+    <p id="paragraph">
+    The sun rises in the east. Every morning is a new opportunity to learn something new.
+    </p>
+
+    <textarea
+      id="typing"
+      placeholder="Start typing here..."
+      rows="5"
+      oninput="checkTyping()">
+    </textarea>
+
+    <h3 id="result">Start typing!</h3>
+
+    <script>
+    function checkTyping() {
+        let original =
+        document.getElementById("paragraph").innerText;
+
+        let typed =
+        document.getElementById("typing").value;
+
+        if (typed === original) {
+            document.getElementById("result").innerText =
+            "Excellent! Paragraph completed.";
+        } else {
+            document.getElementById("result").innerText =
+            "Keep typing...";
+        }
+    }
+    </script>
+    <!-- Typing Practice Section END -->
 
 </body>
 </html>
